@@ -37,15 +37,16 @@ Upon completion of the course, students shall:
 
 ### Knowledge
 
-- Understand the key principles of mathematical optimization and its potential impact on society.
-- Understand which methodology is suited to different types of mathematical optimization problems.
 - Be able to identify real-world problems and situations where mathematical optimization can improve decision-making.
+- Be able to explain mathematical optimization terms such as optimality gap, duality, sensitivity analysis, and shadow prices.
+- Understand the difference between exact and heuristic methods and know when and how to apply them in different problem settings.
 
 ### Skills
 
-- Be able to model mathematical optimization problems in a structured fashion.
-- Be able to solve simple mathematical optimization problems by hand and more complex variants using Python.
-- Have developed analytical skills to interpret solver output in light of the problem at hand.
+- Be able to model realistic mathematical optimization problems in a structured fashion.
+- Be able to solve simple mathematical optimization problems by hand using the simplex method and more complex variants using Python.
+- Have developed analytical skills to interpret solver output in light of the problem at hand, such as optimality gap and shadow prices.
+- Be able to illustrate the use of a heuristic such as adaptive large neighborhood search (ALNS) with a simple optimization problem.
 
 ### General competence
 
@@ -57,13 +58,17 @@ Upon completion of the course, students shall:
 
 One 90-minute lecture and one 90-minute practical per week over 12 weeks. Practicals use Python notebooks, which can be run in Google Colab.
 
+### Student workload
+
+The estimated average workload is approximately **203 hours** for the course: 72 hours for teaching and related study, about 45 hours for reading, and 86 hours for assessment and exam preparation.
+
 ### Recommended prerequisites
 
 Familiarity with Python is strongly recommended.
 
 ### Compulsory activity and assessment
 
-- Individual 5-hour written exam graded A–F.
+- Individual 6-hour written exam graded A–F.
 - [Group project](group-work.md) (maximum 3 students) on a case study during weeks 5–10.
 
 ### Literature
