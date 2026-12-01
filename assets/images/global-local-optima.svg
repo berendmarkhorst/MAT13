@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="title description">
+  <title id="title">Local and global optima</title>
+  <desc id="description">A line with two peaks. The lower peak is a local optimum; the higher peak is the global optimum. Higher means a better objective value.</desc>
+  <rect width="720" height="300" fill="#fff"/>
+  <path d="M60 245H680M60 245V25" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <path d="M60 230C105 225 130 145 190 145S250 230 320 230S415 70 500 70S610 210 660 230" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="190" cy="145" r="7" fill="#a16207"/>
+  <circle cx="500" cy="70" r="7" fill="#047857"/>
+  <text x="190" y="119" text-anchor="middle" fill="#a16207" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Local optimum</text>
+  <text x="500" y="43" text-anchor="middle" fill="#047857" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Global optimum</text>
+  <text x="370" y="282" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif" font-size="16">Possible solutions</text>
+  <text x="22" y="143" transform="rotate(-90 22 143)" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif" font-size="16">Value (higher is better)</text>
+</svg>

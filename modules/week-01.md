@@ -7,17 +7,20 @@ nav_order: 1
 
 # Module 1: What is mathematical optimization?
 
-An introduction to mathematical optimization and how to turn a decision problem into a model.
+Welcome to the world of mathematical optimization! In this course, you will learn all the ins and outs of modeling and solving real life decision problems. But before that, let's zoom out a bit: In the map below, you can see *The Map of Mathematics*, which covers many different fields, such as linear algebra, combinatorics, and computer science. Obviously, we will study *optimization*, but you should know that this field is also related to the aforementioned (and many more) fields.
 
 ![The Map of Mathematics, showing how different areas of mathematics connect](https://live.staticflickr.com/272/32264483720_c51bdde679_b.jpg)
 
 *The Map of Mathematics by [Dominic Walliman](https://www.flickr.com/photos/95869671@N08/32264483720/).*
 
-Topics covered:
+If we zoom in on the field of optimization, there are roughly two methodology classes we will study in this course: exact solution methods and heuristics. For exact methods, this course focuses on (integer) linear programming; for heuristics, we will study adaptive large neighborhood search and genetic algorithms.
+Other exact methods include:
 
-- Modelling: sets, parameters, decision variables, objective function, and constraints
-- Global optimum
-- Feasible region
+- **Dynamic programming:** break a problem into smaller, related problems.
+- **Constraint programming:** search for solutions that satisfy a set of rules.
+- **Exhaustive enumeration:** check every possible solution.
+
+For this course, these methods are out of scope, but you can keep them in mind when you're working at a company (or have to write a master's thesis).
 
 ## Five questions that will help you model integer linear programs better
 
@@ -105,6 +108,36 @@ Having transferred the problem statement into an actual ILP, you might wonder wh
 ### For next time
 
 What I would like you to take home is the structured approach that we followed. Try to ask yourself these five questions every time you read a problem statement. If you have done this a couple of times, it will become much easier to model more complex ILPs and to analyse them. So next time you come across a Travelling Salesman Problem, Knapsack problem, or Set Cover, you know what to do!
+
+## Coming back to our two methodology classes
+Now, we have touched upon ILPs, but we also saw another methodology class: heuristics! What's actually the difference between those and exact methods? In the table below, I try to explain this more concretely:
+
+$$
+\begin{array}{l|l|l}
+ & \text{Exact methods (ILPs)} & \text{Heuristics} \\
+\hline
+\text{Aim} & \text{Find the best solution} & \text{Find a good solution} \\
+\text{Proof} & \text{Can prove it is best} & \text{Usually cannot prove it} \\
+\text{Hard problems} & \text{May take a long time} & \text{Often useful sooner} \\
+\text{In this course} & \text{(Integer) linear programming} & \text{ALNS, genetic algorithms}
+\end{array}
+$$
+
+What does *best* mean here? Let's use the investment problem from above for an illustration and introduce a few terms:
+
+- A **feasible solution** follows all the rules, including the €15,000 budget.
+- The **global optimum** is the feasible choice with the highest NPV.
+- A **local optimum** looks best among choices that differ only a little, but there may be a better choice elsewhere.
+
+![A lower local peak and a higher global peak on a graph of solution value]({{ '/assets/images/global-local-optima.svg' | relative_url }})
+
+*In this sketch, higher points are better. The local peak beats nearby choices and the global peak beats every choice shown.*
+
+Here is what that means for the investment problem. Each square is one investment; a filled square means we select it.
+
+![Two rows of seven investments comparing a local choice worth €45,500 with the global choice worth €46,000]({{ '/assets/images/investment-local-global.svg' | relative_url }})
+
+The top choice cannot be improved by changing just **one** investment: adding one breaks the budget, and removing one lowers the NPV. It is a *local* optimum for that kind of change. The bottom choice has a higher NPV and still fits the budget. It is the *global* optimum. An exact solver can prove that no feasible choice is better; a heuristic might find it but usually cannot prove it is best.
 
 <script type="text/x-mathjax-config">
 MathJax.Hub.Config({tex2jax: {inlineMath: [['$', '$']]}});
