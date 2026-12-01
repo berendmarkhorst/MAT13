@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 332" role="img" aria-labelledby="title description">
+  <title id="title">Four additional investment rules</title>
+  <desc id="description">Rule 1: investments 1 and 3 cannot both be chosen. Rule 2: choosing 4 requires choosing 2. Rule 3: choose at least one of 2, 3, and 7. Rule 4: choose 1 and 5 together or choose neither.</desc>
+  <rect width="720" height="332" fill="#fff"/>
+  <g fill="#f8fafc" stroke="#cbd5e1">
+    <rect x="20" y="18" width="330" height="142" rx="10"/>
+    <rect x="370" y="18" width="330" height="142" rx="10"/>
+    <rect x="20" y="174" width="330" height="142" rx="10"/>
+    <rect x="370" y="174" width="330" height="142" rx="10"/>
+  </g>
+  <g fill="#1f2937" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle">
+    <text x="185" y="47">Rule 1: cannot choose both</text>
+    <text x="535" y="47">Rule 2: if 4, then 2</text>
+    <text x="185" y="203">Rule 3: choose at least one</text>
+    <text x="535" y="203">Rule 4: together or neither</text>
+  </g>
+  <g fill="#475569">
+    <rect x="98" y="72" width="48" height="48" rx="6"/>
+    <rect x="224" y="72" width="48" height="48" rx="6"/>
+    <rect x="448" y="72" width="48" height="48" rx="6"/>
+    <rect x="574" y="72" width="48" height="48" rx="6"/>
+    <rect x="82" y="228" width="44" height="44" rx="6"/>
+    <rect x="163" y="228" width="44" height="44" rx="6"/>
+    <rect x="244" y="228" width="44" height="44" rx="6"/>
+    <rect x="448" y="228" width="48" height="48" rx="6"/>
+    <rect x="574" y="228" width="48" height="48" rx="6"/>
+  </g>
+  <g fill="#fff" font-family="Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="122" y="104">1</text><text x="248" y="104">3</text>
+    <text x="472" y="104">4</text><text x="598" y="104">2</text>
+    <text x="104" y="257">2</text><text x="185" y="257">3</text><text x="266" y="257">7</text>
+    <text x="472" y="260">1</text><text x="598" y="260">5</text>
+  </g>
+  <g fill="#475569" font-family="Arial, sans-serif" font-size="28" text-anchor="middle">
+    <text x="185" y="104">×</text><text x="535" y="104">→</text>
+    <text x="535" y="260">↔</text>
+  </g>
+  <g fill="#374151" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">
+    <text x="185" y="146">1 and 3 cannot be together</text>
+    <text x="535" y="146">Choosing 4 requires 2</text>
+    <text x="185" y="301">At least one of 2, 3, 7</text>
+    <text x="535" y="301">Select both 1 and 5, or neither</text>
+  </g>
+</svg>

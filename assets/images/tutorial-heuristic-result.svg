@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="title description">
+  <title id="title">Quick rule compared with the best portfolio</title>
+  <desc id="description">The quick rule selects investments 5 and 4 for 41,500 euros NPV. The best portfolio selects investments 1, 2, and 5 for 46,000 euros NPV, a difference of 4,500 euros.</desc>
+  <rect width="720" height="220" fill="#fff"/>
+  <text x="20" y="29" fill="#1f2937" font-family="Arial, sans-serif" font-size="19" font-weight="bold">Total NPV (€)</text>
+  <text x="20" y="76" fill="#1f2937" font-family="Arial, sans-serif" font-size="17" font-weight="bold">Quick rule: 5 + 4</text>
+  <text x="20" y="98" fill="#475569" font-family="Arial, sans-serif" font-size="14">Cash: €13,000</text>
+  <rect x="240" y="58" width="349" height="40" rx="5" fill="#475569"/>
+  <text x="578" y="84" text-anchor="end" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="bold">€41,500</text>
+  <text x="20" y="146" fill="#047857" font-family="Arial, sans-serif" font-size="17" font-weight="bold">Best: 1 + 2 + 5</text>
+  <text x="20" y="168" fill="#475569" font-family="Arial, sans-serif" font-size="14">Cash: €14,500</text>
+  <rect x="240" y="128" width="387" height="40" rx="5" fill="#047857"/>
+  <text x="616" y="154" text-anchor="end" fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="bold">€46,000</text>
+  <text x="240" y="204" fill="#374151" font-family="Arial, sans-serif" font-size="15">The quick rule is €4,500 below the best portfolio.</text>
+</svg>

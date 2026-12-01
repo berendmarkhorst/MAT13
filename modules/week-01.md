@@ -151,6 +151,143 @@ Here is what that means for the investment problem. Each square is one investmen
 
 The top choice cannot be improved by changing just **one** investment: adding one breaks the budget, and removing one lowers the NPV. It is a *local* optimum for that kind of change. The bottom choice has a higher NPV and still fits the budget. It is the *global* optimum. An exact solver can prove that no feasible choice is better; a heuristic might find it but usually cannot prove it is best.
 
+## Tutorial exercises
+
+Work in pairs and try each exercise before opening its answer. Use the seven-investment table above unless an exercise gives different data. No solver or programming is needed.
+
+### 1. Check four portfolios
+
+Each row below is a portfolio; a filled square means that investment is selected. For A, B, C, and D, calculate the cash required and total NPV. Is each one feasible? How much budget is left, or how far over budget is it? Which choice makes the budget constraint binding?
+
+![Four portfolios A to D shown as seven yes-or-no investment squares each: A selects 1, 2, 5; B selects 1, 5, 7; C selects 1, 4, 5; D selects 1, 3, 4]({{ '/assets/images/tutorial-portfolio-choices.svg' | relative_url }})
+
+<details markdown="block">
+<summary>Show answer to exercise 1</summary>
+
+- **A (1, 2, 5):** €14,500 cash; €46,000 NPV; feasible with €500 slack.
+- **B (1, 5, 7):** €15,000 cash; €45,500 NPV; feasible with no slack. The budget constraint is **binding**.
+- **C (1, 4, 5):** €18,000 cash; €57,500 NPV; infeasible because it exceeds the budget by €3,000.
+- **D (1, 3, 4):** €14,500 cash; €45,500 NPV; feasible with €500 slack.
+
+![Cash bars for portfolios A, B, and C compared with the €15,000 budget]({{ '/assets/images/investment-budget-examples.svg' | relative_url }})
+
+*The bars show A, B, and C in order. D uses the same €14,500 as A, but has a lower NPV.*
+
+The highest NPV in this list belongs to an infeasible portfolio, so it cannot be chosen.
+
+</details>
+
+### 2. Escape a local optimum
+
+Return to portfolio D (investments 1, 3, and 4) in exercise 1. Suppose a **small change** means adding **one** investment or removing **one** investment. Can such a change improve its NPV without breaking the budget? Then compare D with portfolio A (investments 1, 2, and 5). Which investments must change to get from D to A, and how much higher is A's NPV?
+
+<details markdown="block">
+<summary>Show answer to exercise 2</summary>
+
+D costs €14,500, so only €500 remains. Every unselected investment costs at least €2,500, so adding one breaks the budget. Removing one lowers NPV because every investment has a positive NPV. D is therefore a **local optimum** for this particular kind of small change.
+
+To reach A, remove investments 3 and 4 and add 2 and 5: four yes-or-no choices change. A also costs €14,500, but its NPV is €46,000, which is €500 higher than D's €45,500. A is the **global optimum**.
+
+![Portfolio D as the local choice and portfolio A as the global choice, showing which investments are selected]({{ '/assets/images/investment-local-global.svg' | relative_url }})
+
+</details>
+
+### 3. Try a quick decision rule
+
+Start with the investment with the highest individual NPV. Then consider the remaining investments in descending NPV order, taking each one if it fits the remaining budget. Which investments do you get? Compare their total NPV with the best portfolio shown above. What does this tell you about this **heuristic**?
+
+![Flow diagram: rank investments by NPV, check whether the next fits, take or skip it, then repeat]({{ '/assets/images/tutorial-heuristic-steps.svg' | relative_url }})
+
+<details markdown="block">
+<summary>Show answer to exercise 3</summary>
+
+The rule first takes investment 5 (€7,000 cash; €22,000 NPV), then investment 4 (€6,000 cash; €19,500 NPV). No other investment fits in the remaining €2,000. The result is €41,500 NPV, compared with €46,000 for investments 1, 2, and 5. This quick rule finds a feasible choice, but it misses the best one.
+
+![Bar chart comparing the quick rule's €41,500 NPV with the best portfolio's €46,000 NPV]({{ '/assets/images/tutorial-heuristic-result.svg' | relative_url }})
+
+</details>
+
+### 4. Model a new investment problem
+
+This exercise adapts [Problem 2(a) of MIT's *Optimization Methods in Management Science* Problem Set 6](https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/b51c63cf525ac23357d8f40661b2bb9a_MIT15_053S13_ps6.pdf#page=2). The cash budget is 28; cash and NPV use the same units in the table.
+
+$$
+\begin{array}{c|rrrrrr}
+\text{Investment} & 1 & 2 & 3 & 4 & 5 & 6 \\
+\hline
+\text{Cash required} & 10 & 14 & 8 & 6 & 12 & 8 \\
+\text{NPV} & 33 & 45 & 25 & 17 & 39 & 23
+\end{array}
+$$
+
+Answer the five modelling questions from the story: What are the set, parameters, decision variables, objective function, and constraints? Write a model that chooses whole investments to maximize total NPV without exceeding the budget.
+
+<details markdown="block">
+<summary>Show answer to exercise 4</summary>
+
+The set is $I=\{1,2,3,4,5,6\}$. The parameters are each investment's cash required and NPV, plus the budget of 28. Let $x_i=1$ if investment $i$ is selected and $x_i=0$ otherwise. The objective is total NPV; the budget and yes-or-no choices are the constraints:
+
+$$
+\begin{aligned}
+\max\quad &33x_1+45x_2+25x_3+17x_4+39x_5+23x_6 \\
+\text{s.t.}\quad &10x_1+14x_2+8x_3+6x_4+12x_5+8x_6\leq 28, \\
+&x_i\in\{0,1\}\quad\text{for every }i\in I.
+\end{aligned}
+$$
+
+</details>
+
+### 5. Add business rules
+
+Inspired by [Problem 1(b–e) in the University of Washington's *Modeling Integer Programming Problems* problem set](https://sites.math.washington.edu/~burke/crs/409/hw/hw1_models.pdf#page=1). Return to our original seven investments. Write one constraint for each rule:
+
+1. Investments 1 and 3 cannot both be selected.
+2. Investment 4 may be selected only if investment 2 is also selected.
+3. Select at least one of investments 2, 3, and 7.
+4. Select investments 1 and 5 together, or select neither of them.
+
+![Four investment rules: 1 and 3 cannot be together; 4 requires 2; choose at least one of 2, 3, 7; choose 1 and 5 together or neither]({{ '/assets/images/tutorial-business-rules.svg' | relative_url }})
+
+Do investments 1, 2, and 5 satisfy all four rules? Which rules do investments 1, 3, and 4 satisfy?
+
+<details markdown="block">
+<summary>Show answer to exercise 5</summary>
+
+The four constraints are:
+
+$$
+\begin{aligned}
+x_1+x_3 &\leq 1 &&\text{(Rule 1)} \\
+x_4 &\leq x_2 &&\text{(Rule 2)} \\
+x_2+x_3+x_7 &\geq 1 &&\text{(Rule 3)} \\
+x_1 &= x_5 &&\text{(Rule 4)}
+\end{aligned}
+$$
+
+$$
+\begin{array}{c|cccc}
+\text{Portfolio} & \text{Rule 1} & \text{Rule 2} & \text{Rule 3} & \text{Rule 4} \\
+\hline
+\{1,2,5\} & \text{Yes} & \text{Yes} & \text{Yes} & \text{Yes} \\
+\{1,3,4\} & \text{No} & \text{No} & \text{Yes} & \text{No}
+\end{array}
+$$
+
+Investments 1, 3, and 4 satisfy Rule 3 because they include investment 3. They violate the other three rules.
+
+</details>
+
+### Discuss together
+
+Why can a portfolio with a higher NPV still be unacceptable? Does spending the entire budget guarantee the best NPV? Why does the quick rule in exercise 3 not prove that its answer is optimal?
+
+<details markdown="block">
+<summary>Show discussion points</summary>
+
+The €57,500 portfolio in exercise 1 exceeds the budget. The portfolio that spends exactly €15,000 has a lower NPV than the best one, which leaves €500 unused. The quick rule checks just one sequence of choices; it does not compare every feasible portfolio.
+
+</details>
+
 <script type="text/x-mathjax-config">
 MathJax.Hub.Config({tex2jax: {inlineMath: [['$', '$']]}});
 </script>
