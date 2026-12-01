@@ -1,23 +1,11 @@
 ---
-title: Basic Data Structures
+title: "Module 2: (Integer) linear programming"
 ---
 
-Oct 5
-: [Linked Lists & Encapsulation](#)
-  : [3.1](#), [2.2](#), [2.3](#)
+Theory and Python practice: formulate and solve linear and integer linear programs.
 
-Oct 6
-: **Section**{: .label .label-purple }[Linked Lists](#)
-  : [Solution](#)
+**Background video:**
 
-Oct 7
-: [Resizing Arrays](#)
-  : [2.4](#), [2.5](#)
+[Watch on YouTube](https://www.youtube.com/watch?v=reKV1lRn_uw)
 
-Oct 8
-: **Lab**{: .label .label-purple } [Resizing Arrays](#)
-
-Oct 9
-: [Runtime Analysis](#)
-  : [8.1](#), [8.2](#), [8.3](#), [8.4](#)
-: **HW 2 due**{: .label .label-red }
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/reKV1lRn_uw" title="Module 2 background video 1: (Integer) linear programming" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

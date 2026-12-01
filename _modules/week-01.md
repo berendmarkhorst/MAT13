@@ -1,23 +1,7 @@
 ---
-title: Introduction to Java
+title: "Module 1: What is mathematical optimization?"
 ---
 
-Sep 28
-: [Java & Git](#)
-  : [1.1](#)
+An introduction to mathematical optimization and how to turn a decision problem into a model.
 
-Sep 29
-: **Section**{: .label .label-purple }[Intro to Java](#)
-  : [Solution](#)
-
-Sep 30
-: [Variables & Objects](#)
-  : [1.2](#), [2.1](#)
-
-Oct 1
-: **Lab**{: .label .label-purple } [Intro to Java](#)
-
-Oct 2
-: [Tracing, IntLists, & Recursion](#)
-  : [2.1](#)
-: **HW 1 due**{: .label .label-red }
+**Background reading:** [Five questions that will help you model integer linear programs better](https://medium.com/data-science/five-questions-that-will-help-you-model-integer-linear-programs-better-3256731a258c)
