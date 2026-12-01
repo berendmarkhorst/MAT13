@@ -13,14 +13,16 @@ Welcome to the world of mathematical optimization! In this course, you will lear
 
 *The Map of Mathematics by [Dominic Walliman](https://www.flickr.com/photos/95869671@N08/32264483720/).*
 
-If we zoom in on the field of optimization, there are roughly two methodology classes we will study in this course: exact solution methods and heuristics. For exact methods, this course focuses on (integer) linear programming; for heuristics, we will study adaptive large neighborhood search and genetic algorithms.
+If we zoom in on the field of optimization, there are roughly two methodology classes we will study in this course: **exact solution methods** and **heuristics**. For exact methods, this course focuses on **(integer) linear programming**; for heuristics, we will study adaptive large neighborhood search and genetic algorithms.
 Other exact methods include:
 
 - **Dynamic programming:** break a problem into smaller, related problems.
 - **Constraint programming:** search for solutions that satisfy a set of rules.
 - **Exhaustive enumeration:** check every possible solution.
 
-For this course, these methods are out of scope, but you can keep them in mind when you're working at a company (or have to write a master's thesis).
+For this course, these methods are out of scope, but you can keep them in mind when you're working at a company or any other kind of organization (or have to write a master's thesis).
+
+Now, let's dive right in. Assume we encounter an optimization problem in real life: What are the first steps you should take?
 
 ## Five questions that will help you model integer linear programs better
 
@@ -71,23 +73,23 @@ The investor has €15,000 available and wants to invest in such a way that the 
 
 ### Sets
 
-In essence, a set is a collection of elements. Elements can be literally anything: cities, patients, trucks, you name it. Usually, it becomes clear what the sets are when reading the problem statement. In this case the table shows a collection of investments, so that will be our set. We will refer to this set with the letter $I$.
+In essence, a **set** is a collection of elements. Elements can be literally anything: cities, patients, trucks, you name it. Usually, it becomes clear what the sets are when reading the problem statement. In this case the table shows a collection of investments, so that will be our set. We will refer to this set with the letter $I$.
 
 ### Parameters
 
-A parameter contains a specific value, usually connected to one of the sets. In our case it is the cash required and the NPV of each investment, which will be denoted as $c_i$ and $npv_i$ respectively. Note that the subscript $i$ specifies the investment for $c$ and $npv$. Finally, there is a parameter that is not connected to one of the sets, but is nevertheless quite important: the investment budget $b$.
+A **parameter** contains a specific value, usually connected to one of the sets. In our case it is the cash required and the NPV of each investment, which will be denoted as $c_i$ and $npv_i$ respectively. Note that the subscript $i$ specifies the investment for $c$ and $npv$. Finally, there is a parameter that is not connected to one of the sets, but is nevertheless quite important: the investment budget $b$.
 
 ### Decision variable
 
-The decision variable is, as the name already suggests, a variable that can be altered by the decision maker. In ILPs this is done in such a way to maximize (or minimize) the objective function. So, you should look for choices that should be made by you, according to the problem statement. In our example, it is stated in the very last sentence of the problem: which investments should be bought? Mathematically, we use the binary variable $x_i$ to indicate whether investment $i$ is bought (1) or not (0).
+The **decision variable** is, as the name already suggests, a variable that can be altered by the decision maker. In ILPs this is done in such a way to maximize (or minimize) the objective function. So, you should look for choices that should be made by you, according to the problem statement. In our example, it is stated in the very last sentence of the problem: which investments should be bought? Mathematically, we use the **binary variable** $x_i$ to indicate whether investment $i$ is bought (1) or not (0).
 
 ### Goal
 
-The goal of a mathematical model is usually quantified with an objective function. It is common to maximize this function, but minimization comes down to the same idea. The goal of our example is to maximize the NPV of the investor's portfolio. For each investment, it should be determined if it is bought or not, and if so, we should add the corresponding NPV to our total revenue. This is done in line (1a) below: it sums over all investments and multiplies the decision variable $x_i$ with the parameter $npv_i$. After all, if $x_i$ equals 0, nothing gets added, but it does when $x_i$ equals 1. Note that $\max$ is written before the objective function, making clear that the goal is maximization.
+The goal of a mathematical model is usually quantified with an **objective function**. It is common to maximize this function, but minimization comes down to the same idea. The goal of our example is to maximize the NPV of the investor's portfolio. For each investment, it should be determined if it is bought or not, and if so, we should add the corresponding NPV to our total revenue. This is done in line (1a) below: it sums over all investments and multiplies the decision variable $x_i$ with the parameter $npv_i$. After all, if $x_i$ equals 0, nothing gets added, but it does when $x_i$ equals 1. Note that $\max$ is written before the objective function, making clear that the goal is maximization.
 
 ### Constraints
 
-If there were no restrictions, the ILP with only line (1a) would decide to go for all investments. However, this is not the case: there is a cash budget $b$ that cannot be exceeded. So, the cash required for all the investments made cannot be bigger than $b$. Similar to line (1a), the total cash required is computed with a summation over all investments and a multiplication between the decision variable $x_i$ and the parameter $c_i$.
+If there were no **constraints** (restrictions), the ILP with only line (1a) would decide to go for all investments. However, this is not the case: there is a cash budget $b$ that cannot be exceeded. So, the cash required for all the investments made cannot be bigger than $b$. Similar to line (1a), the total cash required is computed with a summation over all investments and a multiplication between the decision variable $x_i$ and the parameter $c_i$.
 
 ### In mathematical notation
 
@@ -99,7 +101,7 @@ $$
 \end{aligned}
 $$
 
-The last line, (1c), is called the integrality constraint and tells us what kind of values the decision variable can get. In this case it is a binary variable, because we are solving the 0/1 Knapsack problem.
+The last line, (1c), is called the **integrality constraint** and tells us what kind of values the decision variable can get. In this case it is a binary variable, because we are solving the 0/1 Knapsack problem.
 
 ### But what about the investor?
 
@@ -123,9 +125,19 @@ $$
 \end{array}
 $$
 
-What does *best* mean here? Let's use the investment problem from above for an illustration and introduce a few terms:
+What does *best* mean here? Let's use the investment problem from above to introduce a few terms. First, which choices are allowed by the budget?
 
 - A **feasible solution** follows all the rules, including the €15,000 budget.
+- An **infeasible solution** breaks at least one rule. Investments 1, 4, and 5 cost €18,000, which is €3,000 over budget.
+- **Slack** is the amount left before a limit is reached. Investments 1, 2, and 5 cost €14,500, leaving €500 of budget slack.
+- A **binding constraint** is a limit reached exactly. Investments 1, 5, and 7 use all €15,000. This portfolio is feasible, but its €45,500 NPV is below the best portfolio's €46,000.
+
+![Cash needed for three investment portfolios compared with the €15,000 budget: one leaves €500, one uses the budget exactly, and one exceeds it by €3,000]({{ '/assets/images/investment-budget-examples.svg' | relative_url }})
+
+*The dashed line is the €15,000 budget. The bars show cash required, not NPV. A portfolio that uses the whole budget is not necessarily the best one.*
+
+Among the feasible choices, how do we decide which is best?
+
 - The **global optimum** is the feasible choice with the highest NPV.
 - A **local optimum** looks best among choices that differ only a little, but there may be a better choice elsewhere.
 

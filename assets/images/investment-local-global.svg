@@ -12,7 +12,7 @@
   <text x="616" y="38" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif" font-size="16">7</text>
   <rect x="20" y="57" width="680" height="103" rx="12" fill="#fffbeb"/>
   <text x="36" y="89" fill="#a16207" font-family="Arial, sans-serif" font-size="19" font-weight="bold">Local choice</text>
-  <text x="36" y="119" fill="#1f2937" font-family="Arial, sans-serif" font-size="15">Cash: €15,000</text>
+  <text x="36" y="119" fill="#1f2937" font-family="Arial, sans-serif" font-size="15">Cash: €14,500</text>
   <text x="36" y="143" fill="#1f2937" font-family="Arial, sans-serif" font-size="15">NPV: €45,500</text>
   <g stroke="#64748b" stroke-width="2">
     <rect x="264" y="77" width="32" height="32" rx="5" fill="#a16207"/>
