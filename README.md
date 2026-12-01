@@ -1,16 +1,16 @@
 ---
 layout: home
-title: MAT13
+title: "MAT13: Mathematical optimization in practice"
 nav_exclude: true
 permalink: /:path/
 seo:
   type: Course
-  name: MAT13
+  name: "MAT13: Mathematical optimization in practice"
 ---
 
-# MAT13 at NHH
+# MAT13: Mathematical optimization in practice
 
-Welcome to MAT13 at NHH. This website contains course information, materials, and exercises.
+Welcome to MAT13: Mathematical optimization in practice at NHH. This website contains course information, materials, and exercises.
 
 The course is taught by [Berend Markhorst](staff.md), Department of Business and Management Science.
 

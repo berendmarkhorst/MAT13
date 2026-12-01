@@ -3,7 +3,6 @@
 
 // Just the Class styles
 @import 'announcement';
-@import 'module';
 @import 'schedule';
 @import 'staffer';
 
@@ -16,6 +15,41 @@ code {
 
 iframe {
   max-width: 100%;
+}
+
+.learning-steps {
+  display: grid;
+  gap: $sp-3;
+  grid-template-columns: 1fr;
+
+  @include mq(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  &.learning-steps-single {
+    grid-template-columns: 1fr;
+  }
+
+  &.learning-steps-exact {
+    @include mq(lg) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  article {
+    border: $border $border-color;
+    border-radius: $border-radius;
+    margin: 0;
+    padding: $sp-3;
+  }
+
+  h3 {
+    margin: $sp-2 0;
+  }
+
+  p {
+    margin-bottom: 0;
+  }
 }
 
 details {

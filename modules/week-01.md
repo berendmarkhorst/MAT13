@@ -1,6 +1,11 @@
 ---
-title: "Module 1: What is mathematical optimization?"
+layout: page
+title: "Module 1"
+parent: Calendar
+nav_order: 1
 ---
+
+# Module 1: What is mathematical optimization?
 
 An introduction to mathematical optimization and how to turn a decision problem into a model.
 

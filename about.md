@@ -2,7 +2,7 @@
 layout: page
 title: Course information
 description: >-
-    Course overview, learning outcomes, teaching, and assessment for MAT13.
+    Course overview, learning outcomes, teaching, and assessment for MAT13 — Mathematical optimization in practice.
 ---
 
 # Course information
@@ -20,7 +20,7 @@ description: >-
 
 ## Course overview
 
-How should a hospital assign surgeons to operating rooms to help more patients? What is an extra machine hour worth? How should deliveries be routed or jobs scheduled? Students learn to translate business decisions from both the public and private sectors into mathematical models, solve them by hand and in Python, and explain what the results mean for a decision-maker.
+MAT13 covers mathematical optimization in practice. How should a hospital assign surgeons to operating rooms to help more patients? What is an extra machine hour worth? How should deliveries be routed or jobs scheduled? Students learn to translate business decisions from both the public and private sectors into mathematical models, solve them by hand and in Python, and explain what the results mean for a decision-maker.
 
 ## Topics
 
@@ -69,7 +69,7 @@ Familiarity with Python is strongly recommended.
 ### Compulsory activity and assessment
 
 - Individual 6-hour written exam graded A–F.
-- [Group project](group-work.md) (maximum 3 students) on a case study during weeks 5–10.
+- [Group project](group-work.md) (maximum 3 students): case study kick-off in Module 6, with presentations and reports due in Module 11.
 
 ### Literature
 

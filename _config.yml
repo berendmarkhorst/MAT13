@@ -14,8 +14,8 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: MAT13
-tagline: MAT13 at NHH
-description: Course syllabus, materials, and exercises.
+tagline: Mathematical optimization in practice
+description: Course syllabus, materials, and exercises for MAT13 — Mathematical optimization in practice.
 author: Berend Markhorst
 baseurl: "/MAT13"
 url: "https://berendmarkhorst.github.io"
@@ -37,7 +37,6 @@ footer_content:
 # Collections for website data
 collections:
   staffers:
-  modules:
   schedules:
   announcements:
 # Default layouts for each collection type
@@ -50,11 +49,6 @@ defaults:
       height: 300
       subpath: '/assets/images/'
       width: 300
-  - scope:
-      path: ''
-      type: modules
-    values:
-      layout: module
   - scope:
       path: ''
       type: schedules

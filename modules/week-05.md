@@ -1,6 +1,11 @@
 ---
-title: "Module 5: Solving ILPs with Python"
+layout: page
+title: "Module 5"
+parent: Calendar
+nav_order: 5
 ---
+
+# Module 5: Solving ILPs with Python
 
 Put the exact methods from Part 1 into practice with Python.
 

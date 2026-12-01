@@ -1,8 +1,13 @@
 ---
-title: "Module 2: (Integer) linear programming"
+layout: page
+title: "Module 2"
+parent: Calendar
+nav_order: 2
 ---
 
-Theory and Python practice: formulate and solve linear and integer linear programs.
+# Module 2: (Integer) linear programming
+
+Theory: formulate linear and integer linear programming models.
 
 **Background video:**
 

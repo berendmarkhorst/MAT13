@@ -1,8 +1,13 @@
 ---
-title: "Module 9: Genetic algorithms"
+layout: page
+title: "Module 9"
+parent: Calendar
+nav_order: 9
 ---
 
-Theory and Python practice: explore genetic algorithms as a heuristic method.
+# Module 9: Genetic algorithms
+
+Theory: learn how genetic algorithms work as a heuristic method.
 
 **Background video:**
 

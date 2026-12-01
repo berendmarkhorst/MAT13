@@ -1,8 +1,13 @@
 ---
-title: "Module 3: Duality, shadow prices, optimality gaps, and sensitivity analysis"
+layout: page
+title: "Module 3"
+parent: Calendar
+nav_order: 3
 ---
 
-Theory and Python practice: interpret solutions and how they change when model inputs change.
+# Module 3: Duality, shadow prices, optimality gaps, and sensitivity analysis
+
+Theory: understand duality, shadow prices, optimality gaps, and sensitivity analysis.
 
 **Background videos:**
 

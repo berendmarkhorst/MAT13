@@ -6,7 +6,7 @@ description: Team case study and modeling choices for MAT13.
 
 # Group work
 
-Work in teams of **maximum 3 students** and choose **one of two cases**: one in the public sector or one in the private sector. The project takes place during weeks 5–10.
+Work in teams of **maximum 3 students** and choose **one of two cases**: one in the public sector or one in the private sector. The cases are introduced in Module 6. Work on them through Module 10, then present them and submit your report in Module 11.
 
 ## Goal
 
@@ -33,4 +33,4 @@ Use these questions to guide your work:
 
 ## Practical details
 
-*Submission instructions and deadlines will follow.*
+*Submission instructions and the calendar date of the Module 11 report deadline will follow.*

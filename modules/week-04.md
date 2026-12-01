@@ -1,8 +1,13 @@
 ---
-title: "Module 4: Solving ILPs by hand with the simplex method"
+layout: page
+title: "Module 4"
+parent: Calendar
+nav_order: 4
 ---
 
-Theory and practice: work through the simplex method by hand.
+# Module 4: Solving ILPs by hand with the simplex method
+
+Application: work through the simplex method by hand.
 
 **Background video:**
 
