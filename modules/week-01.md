@@ -13,7 +13,9 @@ Welcome to the world of mathematical optimization! In this course, you will lear
 
 *The Map of Mathematics by [Dominic Walliman](https://www.flickr.com/photos/95869671@N08/32264483720/).*
 
-If we zoom in on the field of optimization, there are roughly two methodology classes we will study in this course: **exact solution methods** and **heuristics**. For exact methods, this course focuses on **(integer) linear programming**; for heuristics, we will study adaptive large neighborhood search and genetic algorithms.
+An **optimization problem** asks us to choose the best option from the options we are allowed to take. We describe the choices with **decision variables**, the rules with **constraints**, and what “best” means with an **objective**. [Google's introduction to optimization](https://developers.google.com/optimization/introduction/python#what_is_an_optimization_problem) explains these ideas with a delivery example. For now, you can forget about these terms: They will become more clear while going through this module.
+
+If we zoom in on the field of optimization from the map above, there are two methodology classes for optimization problems that we will study in this course: **exact solution methods** and **heuristics**. For exact methods, this course focuses on **(integer) linear programming**; for heuristics, we will study adaptive large neighborhood search and genetic algorithms.
 Other exact methods include:
 
 - **Dynamic programming:** break a problem into smaller, related problems.
@@ -112,7 +114,7 @@ Having transferred the problem statement into an actual ILP, you might wonder wh
 What I would like you to take home is the structured approach that we followed. Try to ask yourself these five questions every time you read a problem statement. If you have done this a couple of times, it will become much easier to model more complex ILPs and to analyse them. So next time you come across a Travelling Salesman Problem, Knapsack problem, or Set Cover, you know what to do!
 
 ## Coming back to our two methodology classes
-Now, we have touched upon ILPs, but we also saw another methodology class: heuristics! What's actually the difference between those and exact methods? In the table below, I try to explain this more concretely:
+Now, we have touched upon ILPs, but we also saw another methodology class: heuristics! A **heuristic** is a practical method for finding a good solution to an optimization problem. It uses rules to guide the search, but usually cannot guarantee that the solution it finds is the best possible. What's actually the difference between heuristics and exact methods? In the table below, I try to explain this more concretely:
 
 $$
 \begin{array}{l|l|l}

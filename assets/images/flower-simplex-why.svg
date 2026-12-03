@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title description">
+  <title id="title">Why simplex searches vertices</title>
+  <desc id="description">Two plots show the same grey feasible polygon against pink infeasible space. On the left, parallel profit lines move toward the green optimal vertex at (2,2). On the right, orange arrows follow feasible edges from (0,0) through (3,0) to (2,2). A final note says the tableau proves the maximum profit is 100 euros.</desc>
+  <defs>
+    <marker id="why-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="720" height="520" fill="#fff"/>
+  <text x="24" y="34" fill="#1f2937" font-family="Arial,sans-serif" font-size="21" font-weight="bold">Why simplex searches vertices</text>
+  <rect x="20" y="55" width="328" height="365" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="372" y="55" width="328" height="365" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="86" fill="#1f2937" font-family="Arial,sans-serif" font-size="17" font-weight="bold">1. Slide the profit line</text>
+  <text x="390" y="86" fill="#1f2937" font-family="Arial,sans-serif" font-size="17" font-weight="bold">2. Move along the edges</text>
+  <rect x="74" y="125" width="220" height="220" fill="#fee2e2"/>
+  <rect x="416" y="125" width="220" height="220" fill="#fee2e2"/>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M118 125 V345 M162 125 V345 M206 125 V345 M250 125 V345 M294 125 V345 M74 301 H294 M74 257 H294 M74 213 H294 M74 169 H294 M74 125 H294"/>
+    <path d="M460 125 V345 M504 125 V345 M548 125 V345 M592 125 V345 M636 125 V345 M416 301 H636 M416 257 H636 M416 213 H636 M416 169 H636 M416 125 H636"/>
+  </g>
+  <polygon points="74,345 206,345 162,257 74,169" fill="#e2e8f0"/>
+  <polygon points="416,345 548,345 504,257 416,169" fill="#e2e8f0"/>
+  <g fill="none" stroke-width="2">
+    <path d="M74 169 L250 345 M96 125 L206 345" stroke="#64748b"/>
+    <path d="M416 169 L592 345 M438 125 L548 345" stroke="#64748b"/>
+  </g>
+  <path d="M74 213 L162 345" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M74 147 L206 345" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M74 125 L220.67 345" stroke="#047857" stroke-width="3" stroke-dasharray="7 4"/>
+  <g fill="none" stroke-width="2" stroke-dasharray="6 4">
+    <path d="M42 370 H60" stroke="#94a3b8"/>
+    <path d="M135 370 H153" stroke="#b45309"/>
+    <path d="M228 370 H246" stroke="#047857"/>
+  </g>
+  <g fill="#334155" font-family="Arial,sans-serif" font-size="12">
+    <text x="66" y="374">€60</text>
+    <text x="159" y="374" fill="#92400e">€90</text>
+    <text x="252" y="374" fill="#047857" font-weight="bold">€100</text>
+  </g>
+  <g fill="none" stroke="#b45309" stroke-width="3" marker-end="url(#why-arrow)">
+    <path d="M416 345 L548 345"/>
+    <path d="M548 345 L504 257"/>
+  </g>
+  <g fill="none" stroke="#374151" stroke-width="2">
+    <path d="M74 125 V345 H304"/>
+    <path d="M416 125 V345 H646"/>
+  </g>
+  <g stroke="#fff" stroke-width="2">
+    <circle cx="162" cy="257" r="8" fill="#047857"/>
+    <circle cx="416" cy="345" r="7" fill="#334155"/>
+    <circle cx="548" cy="345" r="7" fill="#b45309"/>
+    <circle cx="504" cy="257" r="8" fill="#047857"/>
+  </g>
+  <g fill="#374151" font-family="Arial,sans-serif" font-size="12">
+    <text x="74" y="365">0</text><text x="206" y="365">3</text><text x="416" y="365">0</text><text x="548" y="365">3</text>
+    <text x="169" y="247" fill="#047857" font-weight="bold">Best vertex</text>
+    <text x="513" y="248" fill="#047857" font-weight="bold">Best vertex</text>
+  </g>
+  <text x="38" y="398" fill="#334155" font-family="Arial,sans-serif" font-size="14">Last touch gives a best vertex.</text>
+  <text x="390" y="398" fill="#334155" font-family="Arial,sans-serif" font-size="14">Each pivot stays feasible and raises profit.</text>
+  <rect x="20" y="440" width="680" height="60" rx="9" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="38" y="466" fill="#065f46" font-family="Arial,sans-serif" font-size="16" font-weight="bold">3. Stop when the tableau gives a ceiling</text>
+  <text x="38" y="487" fill="#065f46" font-family="Arial,sans-serif" font-size="14">No feasible plan can earn more than €100, so the green vertex is globally optimal.</text>
+</svg>

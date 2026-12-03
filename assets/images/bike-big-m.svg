@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-labelledby="title description">
+  <title id="title">A binary switch for cargo-bike setup</title>
+  <desc id="description">The rule y at most 5b links whole cargo-bike production y to a binary setup choice b. When b is zero, no cargo bikes can be built and no setup fee is paid. When b is one, up to five cargo bikes can be built and the 200-euro setup fee is paid. Five is the maximum cargo-bike count allowed by the specialist-hours limit.</desc>
+  <rect width="720" height="310" fill="#fff"/>
+  <text x="24" y="34" fill="#1f2937" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Open the cargo-bike station?</text>
+  <text x="360" y="75" text-anchor="middle" fill="#334155" font-family="Arial,sans-serif" font-size="21" font-weight="bold">y ≤ 5b</text>
+  <rect x="24" y="94" width="326" height="156" rx="9" fill="#f1f5f9" stroke="#94a3b8"/>
+  <rect x="370" y="94" width="326" height="156" rx="9" fill="#e2e8f0" stroke="#94a3b8"/>
+  <g font-family="Arial,sans-serif" fill="#1f2937">
+    <text font-family="Arial,sans-serif" x="45" y="125" font-size="18" font-weight="bold">b = 0 · station closed</text>
+    <text font-family="Arial,sans-serif" x="391" y="125" font-size="18" font-weight="bold">b = 1 · station open</text>
+    <text font-family="Arial,sans-serif" x="45" y="161" font-size="17">y = 0 cargo bikes</text>
+    <text font-family="Arial,sans-serif" x="391" y="161" font-size="17">0 ≤ y ≤ 5 cargo bikes</text>
+    <text font-family="Arial,sans-serif" x="45" y="226" font-size="16">Setup cost: €0</text>
+    <text font-family="Arial,sans-serif" x="391" y="226" font-size="16">Setup cost: €200</text>
+  </g>
+  <g fill="none" stroke="#94a3b8" stroke-width="2">
+    <circle cx="60" cy="190" r="8"/><circle cx="91" cy="190" r="8"/><circle cx="122" cy="190" r="8"/><circle cx="153" cy="190" r="8"/><circle cx="184" cy="190" r="8"/>
+  </g>
+  <g fill="#475569">
+    <circle cx="406" cy="190" r="8"/><circle cx="437" cy="190" r="8"/><circle cx="468" cy="190" r="8"/><circle cx="499" cy="190" r="8"/><circle cx="530" cy="190" r="8"/>
+  </g>
+  <text x="360" y="286" text-anchor="middle" fill="#374151" font-family="Arial,sans-serif" font-size="15">M = 5: specialist hours allow at most five whole cargo bikes.</text>
+</svg>
